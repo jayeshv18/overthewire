@@ -13,7 +13,7 @@
 
 ---
 
-## 01 / OVERVIEW
+## 01  OVERVIEW
 
 A personal documentation repository for solving the **[OverTheWire — Leviathan](https://overthewire.org/wargames/leviathan/)** wargame.
 
@@ -23,7 +23,7 @@ This repository serves as my technical notebook: documenting discoveries, method
 
 The objective isn't just to complete levels. It's to understand what's happening underneath.
 
-## 02 / AREAS OF EXPLORATION
+## 02 AREAS OF EXPLORATION
 
 - **Linux Internals** — Users, groups, permissions, processes and privilege management.
 - **Reverse Engineering** — Understanding executable behavior and program logic.
@@ -32,7 +32,7 @@ The objective isn't just to complete levels. It's to understand what's happening
 - **Privilege Escalation** — SUID binaries and Linux security mechanisms.
 - **Systems Security** — Understanding how operating-system mechanisms affect security.
 
-## 03 / TOOLKIT
+## 03  TOOLKIT
 
 | Tool | Application |
 |---|---|
@@ -45,7 +45,7 @@ The objective isn't just to complete levels. It's to understand what's happening
 | `objdump` | Disassembly |
 | `readelf` | ELF inspection |
 
-## 04 / PROGRESS
+## 04  PROGRESS
 
 | Challenge | Documentation | Status |
 |---|---|---|
@@ -57,7 +57,7 @@ The objective isn't just to complete levels. It's to understand what's happening
 | Leviathan 5 → 6 | [Walkthrough](./level05/) | Pending |
 | Leviathan 6 → 7 | [Walkthrough](./level06/) | Pending |
 
-## 05 / REPOSITORY STRUCTURE
+## 05  REPOSITORY STRUCTURE
 
 ```text
 leviathan/
@@ -86,7 +86,7 @@ leviathan/
     └── useful-commands.md
 ```
 
-## 06 / DOCUMENTATION APPROACH
+## 06  DOCUMENTATION APPROACH
 
 Each level has its own documentation containing:
 
@@ -99,7 +99,7 @@ Each level has its own documentation containing:
 
 The goal is to document the reasoning, not merely the final answer.
 
-## 07 / OBJECTIVE
+## 07 OBJECTIVE
 
 Build practical knowledge in Linux security, systems programming, reverse engineering, and low-level computer security through hands-on experimentation.
 
