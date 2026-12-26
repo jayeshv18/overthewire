@@ -49,7 +49,7 @@ The objective isn't just to complete levels. It's to understand what's happening
 
 | Challenge | Documentation | Status |
 |---|---|---|
-| Leviathan 0 → 1 | [Walkthrough](./level00/) | Pending |
+| Leviathan 0 → 1 | [Walkthrough](./level00/) | Completed |
 | Leviathan 1 → 2 | [Walkthrough](./level01/) | Completed |
 | Leviathan 2 → 3 | [Walkthrough](./level02/) | Pending |
 | Leviathan 3 → 4 | [Walkthrough](./level03/) | Pending |
@@ -69,7 +69,7 @@ leviathan/
 │
 ├── level01/
 │   ├── README.md
-│   └── screenshots/
+│   └── screenshots
 │
 ├── level02/
 │   └── README.md
